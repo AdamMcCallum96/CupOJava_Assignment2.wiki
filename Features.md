@@ -1,1 +1,1 @@
-![The screenshot of the features](https://m.youtube.com/watch?v=g84gn78mwas)
+![The screenshot of the features](https://github.com/AdamMcCallum96/CupOJava_Assignment2/blob/99a792dcc310932857f3a66b24a373c7be401f96/v0.2_release.PNG)
